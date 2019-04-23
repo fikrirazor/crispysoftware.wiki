@@ -1,11 +1,11 @@
-
-
 <font size="5" style="font-size: 18pt">**Poliklinik**</font>
 
-Dipersiapkan oleh:
-
-<span lang="id-ID">Fikri Rozan Imadudin (1301150768)</span>
-
+> Dipersiapkan oleh: IFIK 39-GAB-03
+> 1301164032 - Ilmam Rafidanhutama
+> 1301154720 - Ragil Haditira
+> 1301164203 - Fikri Rozan Imadudin
+> 1301164326 - Anugrah Ramadhan
+> 1301160094 - Muhammad Andi Isra
 <span class="sd-abs-pos" style="position: absolute; top: 0.43in; left: 0in; width: 158px">![](User%20Manual_html_bb77371c3bec2832.png)</span>  
 
 <font size="5" style="font-size: 18pt"><span lang="id-ID">**Prodi**</span></font><font size="5" style="font-size: 18pt"><span lang="sv-SE"> **Teknik Informatika –** </span></font><font size="5" style="font-size: 18pt"><span lang="id-ID">**Universitas Telkom**</span></font>
