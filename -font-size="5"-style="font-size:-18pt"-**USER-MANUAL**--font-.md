@@ -1,4 +1,4 @@
-<font size="5" style="font-size: 18pt">**USER MANUAL**</font>
+
 
 <font size="5" style="font-size: 18pt">**Poliklinik**</font>
 
